@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Action Queue Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-labelledby="page-title">
+      <section class="intro">
+        <p class="eyebrow">Queue visualizer prototype</p>
+        <h1 id="page-title">Action Queue</h1>
+        <p>Advance the queue one step at a time to see the resolved action and the next action enter at the bottom.</p>
+      </section>
+
+      <section class="queue-card" aria-label="Action queue demo">
+        <div class="queue-header">
+          <h2>Upcoming actions</h2>
+          <button id="advance-button" type="button">Advance Queue</button>
+        </div>
+
+        <ol id="queue-list" class="queue-list" aria-live="polite"></ol>
+
+        <aside class="resolved" aria-live="polite">
+          <span class="resolved-label">Last resolved</span>
+          <strong id="last-resolved">None yet</strong>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
